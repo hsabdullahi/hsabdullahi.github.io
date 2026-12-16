@@ -17,12 +17,12 @@
 - [ ] Optional public CV without referees or private contact details.
 - [x] Add education history and postdoctoral institution/month dates from the 26 October handoff.
 - [ ] Reconcile MEC3207/BUK-MEE308 levels and sessions, GET102 programme applicability, and CDL appointment start date.
-- [ ] Speaking details when available; slides can follow later.
+- [x] Publish seven speaking entries with slide PDFs, including Voostech AI Masterclass Day and ICRAST 2026.
+- [ ] Confirm exact event dates for DevFest, Google I/O and ICRAST 2026.
 
 ## Release
 
-- [ ] Verify GitHub Pages settings for the confirmed address, hsabdullahi.github.io.
-- [ ] Complete final content approval, commit/push, pass CI and obtain publication authorisation before manual deployment.
-- [ ] Check the live site after deployment.
+- [x] Pass CI and complete the manual GitHub Pages deployment for `6af7e63`.
+- [ ] Verify the live site at [hsabdullahi.github.io](https://hsabdullahi.github.io/), including the two latest speaking pages and their slide links.
 
 Confirmed: BUK-MEE308 is the display code; the stable course ID and URL remain mee308. Existing publications, portrait and course catalogue are supplied. Development-only dummy examples stay excluded from production.
